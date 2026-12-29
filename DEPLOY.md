@@ -20,7 +20,6 @@ site/
   css/hero-dark.css, css/cardx.css   dark/gold hero and cards
   404.html              not-found page (a copy at the repo root serves GitHub Pages previews)
   robots.txt            preview setting: Disallow all. Change to Allow when the final domain is live
-  js/showroom.js, js/film-frames.js, js/herovideo.js, css/showroom.css   currently unused
   media/                photos (WebP, responsive sizes) and the 80 film frames
   fonts/                Vazirmatn variable font (SIL OFL, licence included)
   _headers              cache headers for Cloudflare Pages (ignored elsewhere)
