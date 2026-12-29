@@ -1,0 +1,4 @@
+# Preview build: keep out of search until the owner approves the final domain.
+# At launch: replace with "User-agent: *\nAllow: /" plus a Sitemap line using the final domain.
+User-agent: *
+Disallow: /
