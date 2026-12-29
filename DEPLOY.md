@@ -11,7 +11,16 @@ site/
   js/config.js          <- the ONE file to edit before going live (form + contact)
   js/app.js             language, header, menu, quote form
   js/film.js            scroll film (phones: media/frames/f01..f80.webp 9:16; landscape >= 760 px: media/frames-wide/w01..w80.webp 16:9; progressive)
-  js/hero.js            hero load sequence (no 3D; three.js removed Dec 2026)
+  js/hero.js            dark hero load sequence
+  js/cardx.js           the three variety cards in the hero (focus / enter)
+  js/gh.js, smooth.js, motion.js, film-scenes.js   hero cards, smooth scroll, reveal motion, film scenes
+  mockups/shared/explorer.js + mockups/vendor/three.module.min.js   3D variety explorer
+                        (three.js r160, MIT, self-hosted, loaded only when a card is opened;
+                        procedural models, not photographs)
+  css/hero-dark.css, css/cardx.css   dark/gold hero and cards
+  404.html              not-found page (a copy at the repo root serves GitHub Pages previews)
+  robots.txt            preview setting: Disallow all. Change to Allow when the final domain is live
+  js/showroom.js, js/film-frames.js, js/herovideo.js, css/showroom.css   currently unused
   media/                photos (WebP, responsive sizes) and the 80 film frames
   fonts/                Vazirmatn variable font (SIL OFL, licence included)
   _headers              cache headers for Cloudflare Pages (ignored elsewhere)
