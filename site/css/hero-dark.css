@@ -118,6 +118,7 @@
 
 /* Band: groves to markets */
 .gh + .gb { margin-top: -16px; } /* .main has a 16 px grid gap; the band joins the hero */
+.gb + .x-film { margin-top: -16px; } /* close the 16 px grid gap so no sand strip shows between the band and the film */
 .gb { position: relative; isolation: isolate; width: 100vw; margin-inline: calc(50% - 50vw); background: var(--gh-bg); color: var(--gh-ivory);
   overflow: hidden; border-top: 1px solid var(--gh-line); }
 .gb picture, .gb img { position: absolute; inset: 0; width: 100%; height: 100%; }
