@@ -3,8 +3,8 @@
 Written 2026-12-23 17:40 (Asia/Tehran). Owner: Ravi. Reports to Ravi in **Persian**.
 
 ## Where things are
-- Repo: `veloratrade/golden-palm-dates` (PUBLIC). Work branch: **`feat/luxury-header-static`**. **PR #1** open, **not merged** — never merge to `main` or publish to a real domain without Ravi's explicit yes.
-- Live preview (GitHub Pages from the work branch, root): https://veloratrade.github.io/golden-palm-dates/site/ — every push to the branch redeploys in ~1–2 min (check `GET /repos/veloratrade/golden-palm-dates/pages/builds/latest` until `built`).
+- Repo: `tiralta/golden-palm-dates` (PUBLIC). Work branch: **`feat/luxury-header-static`**. **PR #1** open, **not merged** — never merge to `main` or publish to a real domain without Ravi's explicit yes.
+- Live preview (GitHub Pages from the work branch, root): https://tiralta.github.io/golden-palm-dates/site/ — every push to the branch redeploys in ~1–2 min (check `GET /repos/tiralta/golden-palm-dates/pages/builds/latest` until `built`).
 - Branch head at handoff: `60e2de5` (WIP mockup notes) ← `9d1be42` (removed "built by hark" badge) ← `b646799` (polish + copy + 3D removal) ← `c4d4d0c` (hero film fix) ← `eccdbbf` (hero film + scroll motion) ← `7990773` (deploy-ready static site).
 - Site code: `site/index.html`, `site/css/`, `site/js/` (form settings in `site/js/config.js`), `site/media/` (hero films `hero-wide*` 16:9 and `hero-tall*` 9:16 as MP4 H.264 Main + WebM, posters; scroll-film frame sets 16:9 and 9:16).
 - Docs to read first: `README.md`, `docs/HANDOFF.md`, `design-skills/`, `DEPLOY.md`, `docs/COPY-CHANGES.md` (39 copy rewrites, before→after), `docs/DESIGN-REVIEW.md` (Unslop/Hallmark audit + suggestions waiting on Ravi), `docs/MOCKUPS-STATUS.md` (full spec of the next task), `docs/mockups-ref/ravi-reference-6.png` (Ravi's reference board).
@@ -46,7 +46,7 @@ Build 4 design-direction mockups under `site/mockups/{a,b,c,d}/` + `site/mockups
 - Form inbox (email vs Formspree/Web3Forms) and final host (GitHub Pages vs Cloudflare Pages).
 - OK to mirror the 16:9 film for English on desktop?
 - Suggestions in docs/DESIGN-REVIEW.md (eyebrows, spaced capitals, metallic headline, heavy weights, hero text blocks, 11 sections, frosted glass).
-- Delete the unused empty repo `veloratrade/golden-palm-preview`?
+- Delete the unused empty repo `tiralta/golden-palm-preview`?
 - Rotate the GitHub token that was pasted in chat.
 
 ## Not testable so far

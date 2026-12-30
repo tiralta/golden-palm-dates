@@ -18,7 +18,7 @@
 - Choose the form service (Formspree / Web3Forms / own endpoint) or an inbox for the mailto fallback.
 - Hosting/domain choice; then set the absolute og:image URL.
 - Real-phone check on an actual iPhone (Safari) and Android: tested here only in emulation (see PR).
-- Owner wants reports via Bale bot: repo secret BALE_BOT_TOKEN in veloratrade/dastyar is empty (BALE_CHAT_ID is set).
+- Owner wants reports via Bale bot: repo secret BALE_BOT_TOKEN in tiralta/dastyar is empty (BALE_CHAT_ID is set).
 
 ## Owner's rules
 - No invented numbers, certificates, years or tonnages.

@@ -47,7 +47,7 @@ Nothing is loaded from Google Fonts or a CDN, so the page also works where those
 
 ## 2a. Cloudflare Pages
 
-1. Cloudflare dashboard > Workers & Pages > Create > Pages > Connect to Git > `veloratrade/golden-palm-dates`.
+1. Cloudflare dashboard > Workers & Pages > Create > Pages > Connect to Git > `tiralta/golden-palm-dates`.
 2. Production branch: `main`. Framework preset: **None**. Build command: *(leave empty)*.
    Build output directory: **`site`**.
 3. Save and deploy. Add the custom domain under the project's Custom domains tab.

@@ -110,8 +110,8 @@ show the poster), English version of the mockups, the other five varieties in th
 - Note: this reverses the earlier "no 3D / three.js" rule for this one component only, on Ravi's request.
 
 ### Deliverables still owed
-- Push to `feat/luxury-header-static`; check `GET /repos/veloratrade/golden-palm-dates/pages/builds/latest` is
-  `built`, then that https://veloratrade.github.io/golden-palm-dates/site/mockups/ answers.
+- Push to `feat/luxury-header-static`; check `GET /repos/tiralta/golden-palm-dates/pages/builds/latest` is
+  `built`, then that https://tiralta.github.io/golden-palm-dates/site/mockups/ answers.
 - Playwright Chromium screenshots per direction: desktop 1440x900 first screen and Pixel 7 first screen (after the
   poster shows), plus the explorer open on desktop and mobile, and one board per direction (desktop + mobile + a lower
   section + explorer), max about 2400 px wide, JPG quality about 85. Look at each and fix overflow, Persian joining
