@@ -191,7 +191,15 @@
         window.location.href = "mailto:" + cfg.mailto + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(mailBody(d));
         say("برنامه‌ی ایمیل شما باز شد؛ پیام را از همان‌جا بفرستید.", "Your email app has opened; send the message from there.", "ok");
       } else {
-        say("ارسال فرم هنوز راه‌اندازی نشده است.", "Sending is not set up yet.", "err");
+        /* Safe mode, no destination yet: copy the ready message so nothing is lost. */
+        var txt = mailBody(d), done = function (ok) {
+          if (ok) say("ارسال آنلاین هنوز فعال نیست. متن درخواست شما کپی شد؛ به‌زودی راه تماس اضافه می‌شود.", "Online sending is not live yet. Your request was copied; a contact channel is coming soon.", "ok");
+          else say("ارسال آنلاین هنوز فعال نیست. متن درخواست را از کادر پیام نگه دارید؛ به‌زودی راه تماس اضافه می‌شود.", "Online sending is not live yet. Please keep your details; a contact channel is coming soon.", "ok");
+        };
+        try {
+          if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(function () { done(true); }, function () { done(false); });
+          else done(false);
+        } catch (err) { done(false); }
       }
     });
   }
